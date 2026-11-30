@@ -1,0 +1,24 @@
+# Python / tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Local runtime state and logs
+logs/
+state/
+*.log
+
+# Market data and sweep artifacts are large/local; keep only the latest
+# committed BTC raw-edge sweep result.
+output/*
+!output/mtf_median_zero_friction_sweep.csv
+*.parquet
+*.csv
+!output/mtf_median_zero_friction_sweep.csv
+
+# Environment / secrets
+.env
+.env.*
